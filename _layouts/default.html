@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="{{ site.lang | default: "en" }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title | strip_html }} — EDOLK{% else %}EDOLK{% endif %}</title>
+  {% if page.description %}<meta name="description" content="{{ page.description | strip_html }}">{% endif %}
+  <meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0b0d" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="{{ "/assets/favicon.svg" | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ "/assets/css/site.css" | relative_url }}">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="container nav" aria-label="Primary">
+      <a class="brand" href="{{ "/" | relative_url }}" aria-label="EDOLK home">
+        <img class="brand-mark" src="{{ "/assets/favicon.svg" | relative_url }}" alt="" width="28" height="28">
+        EDOLK
+      </a>
+      <ul class="nav-links">
+        <li><a href="{{ "/#games" | relative_url }}">Games</a></li>
+        <li class="hide-sm"><a href="{{ "/#about" | relative_url }}">What I do</a></li>
+        <li><a href="{{ "/#contact" | relative_url }}">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="doc">
+    <div class="container">
+      <a class="back" href="{{ "/" | relative_url }}">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        Back to home
+      </a>
+      <article class="prose">
+        {{ content }}
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>&copy; {{ site.time | date: "%Y" }} EDOLK</span>
+      <ul class="footer-links">
+        <li><a href="https://github.com/EDOLK">GitHub</a></li>
+        <li><a href="{{ "/rogue-connector/privacy-policy.html" | relative_url }}">Rogue Connector privacy policy</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

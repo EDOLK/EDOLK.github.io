@@ -4,41 +4,187 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>EDOLK — Android Game Developer</title>
-  <meta name="description" content="EDOLK is an Android game developer.">
-  <style>
-    :root { --bg: #f7f7f5; --fg: #1d1d1f; --muted: #5f6368; --accent: #3ddc84; --card: #ffffff; }
-    @media (prefers-color-scheme: dark) {
-      :root { --bg: #121212; --fg: #ececec; --muted: #a0a0a0; --card: #1e1e1e; }
-    }
-    * { box-sizing: border-box; }
-    body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-    main { max-width: 680px; margin: 0 auto; padding: 72px 16px; }
-    .tag { display: inline-block; padding: 2px 10px; border-radius: 99px; background: var(--accent); color: #0b3d1f; font-size: 14px; font-weight: 600; }
-    h1 { font-size: clamp(36px, 8vw, 56px); line-height: 1.1; margin: 16px 0; }
-    p { color: var(--muted); }
-    section { background: var(--card); border-radius: 12px; padding: 20px 24px; margin-top: 32px; }
-    h2 { margin-top: 0; font-size: 20px; }
-    a { color: inherit; }
-    footer { margin-top: 48px; font-size: 14px; color: var(--muted); }
-  </style>
+  <meta name="description" content="EDOLK is an independent Android game developer building small, playable ideas into polished games for your phone.">
+  <link rel="canonical" href="https://edolk.github.io/">
+  <meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0b0d" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="EDOLK — Android Game Developer">
+  <meta property="og:description" content="Small, playable ideas turned into polished Android games.">
+  <meta property="og:url" content="https://edolk.github.io/">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/site.css">
 </head>
 <body>
-  <main>
-    <span class="tag">Android Game Developer</span>
-    <h1>Hi, I'm EDOLK.</h1>
-    <p>I build games for Android: small, playable ideas turned into polished experiences you can pick up on your phone.</p>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-    <section>
-      <h2>What I do</h2>
-      <p>Game design, gameplay programming, and shipping to Android devices.</p>
+  <header class="site-header">
+    <nav class="container nav" aria-label="Primary">
+      <a class="brand" href="/" aria-label="EDOLK home">
+        <img class="brand-mark" src="/assets/favicon.svg" alt="" width="28" height="28">
+        EDOLK
+      </a>
+      <ul class="nav-links">
+        <li><a href="#games">Games</a></li>
+        <li class="hide-sm"><a href="#about">What I do</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow"><span class="dot" aria-hidden="true"></span>Independent Android game developer</span>
+        <h1>Small ideas, <span class="accent">polished games.</span></h1>
+        <p class="lede">I'm EDOLK. I build games for Android: small, playable ideas turned into polished experiences you can pick up on your phone.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#games">
+            See my games
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="https://github.com/EDOLK">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+            GitHub
+          </a>
+        </div>
+      </div>
     </section>
 
-    <section>
-      <h2>Find me</h2>
-      <p><a href="https://github.com/EDOLK">github.com/EDOLK</a></p>
+    <section class="section" id="games" aria-labelledby="games-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Games</p>
+            <h2 id="games-title">What I've made</h2>
+          </div>
+        </div>
+
+        <article class="game" aria-labelledby="rc-title">
+          <div class="game-art" aria-hidden="true">
+            <svg viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice">
+              <defs>
+                <radialGradient id="rc-bg" cx="30%" cy="20%" r="90%">
+                  <stop offset="0" stop-color="#13392a"/>
+                  <stop offset="1" stop-color="#07110d"/>
+                </radialGradient>
+                <linearGradient id="rc-line" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#3ddc84"/>
+                  <stop offset="1" stop-color="#17a2b8"/>
+                </linearGradient>
+                <pattern id="rc-dots" width="40" height="40" patternUnits="userSpaceOnUse">
+                  <circle cx="20" cy="20" r="1.6" fill="#ffffff" fill-opacity=".14"/>
+                </pattern>
+                <filter id="rc-glow" x="-50%" y="-50%" width="200%" height="200%">
+                  <feGaussianBlur stdDeviation="6" result="b"/>
+                  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+                </filter>
+              </defs>
+              <rect width="600" height="400" fill="url(#rc-bg)"/>
+              <rect width="600" height="400" fill="url(#rc-dots)"/>
+              <g fill="none" stroke="url(#rc-line)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" filter="url(#rc-glow)">
+                <path d="M140 300 H240 V180 H360 V100 H460"/>
+                <path d="M240 180 V100 H190" stroke-opacity=".5"/>
+                <path d="M360 180 H460 V300 H400" stroke-opacity=".5"/>
+              </g>
+              <g stroke="#3ddc84" stroke-width="3">
+                <rect x="124" y="284" width="32" height="32" rx="8" fill="#07110d"/>
+                <rect x="444" y="84" width="32" height="32" rx="8" fill="#3ddc84"/>
+              </g>
+              <g fill="#07110d" stroke="#5be69a" stroke-width="3">
+                <circle cx="240" cy="180" r="9"/>
+                <circle cx="360" cy="180" r="9"/>
+                <circle cx="190" cy="100" r="7" stroke-opacity=".6"/>
+                <circle cx="400" cy="300" r="7" stroke-opacity=".6"/>
+              </g>
+            </svg>
+          </div>
+
+          <div class="game-body">
+            <ul class="chips">
+              <li class="chip">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18a.38.38 0 0 0-.66-.38l-1.86 3.22A11.4 11.4 0 0 0 12 8.1c-1.76 0-3.42.38-4.92 1.04L5.22 5.92a.38.38 0 0 0-.66.38L6.4 9.48A10.8 10.8 0 0 0 1 18h22a10.8 10.8 0 0 0-5.4-8.52ZM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5Zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5Z"/></svg>
+                Android
+              </li>
+              <li class="chip">Free to play</li>
+            </ul>
+            <h3 id="rc-title">Rogue Connector</h3>
+            <p>A game for Android phones. Jump in without an account: your progress and settings stay on your device, and a single optional purchase removes the ads.</p>
+            <ul class="facts">
+              <li><span>Platform</span><span>Android</span></li>
+              <li><span>Price</span><span>Free, ad-supported</span></li>
+              <li><span>Remove ads</span><span>One-time purchase</span></li>
+              <li><span>Account</span><span>None needed</span></li>
+            </ul>
+            <div class="game-links">
+              <a class="btn btn-ghost" href="rogue-connector/privacy-policy.html">Privacy policy</a>
+            </div>
+          </div>
+        </article>
+      </div>
     </section>
 
-    <footer>&copy; EDOLK · <a href="rogue-connector/privacy-policy.html">Rogue Connector privacy policy</a></footer>
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="kicker">What I do</p>
+            <h2 id="about-title">From idea to the Play Store</h2>
+            <p class="section-sub">I handle the whole path myself, from the first prototype to the build on your phone.</p>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <div class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 5.6L20 10l-5.6 2.4L12 18l-2.4-5.6L4 10l5.6-2.4z"/><path d="M19 17l.9 2.1L22 20l-2.1.9L19 23l-.9-2.1L16 20l2.1-.9z"/></svg>
+            </div>
+            <h3>Game design</h3>
+            <p>Finding the small, playable idea at the center and shaping the rules around it.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg>
+            </div>
+            <h3>Gameplay programming</h3>
+            <p>Turning the design into responsive, satisfying play that feels right under your thumb.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>
+            </div>
+            <h3>Shipping to Android</h3>
+            <p>Polishing, testing on real devices, and releasing through Google Play.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="cta">
+          <div>
+            <h2 id="contact-title">Find me on GitHub</h2>
+            <p>Code, projects and updates live at github.com/EDOLK.</p>
+          </div>
+          <a class="btn btn-primary" href="https://github.com/EDOLK">
+            Visit GitHub
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>&copy; 2026 EDOLK</span>
+      <ul class="footer-links">
+        <li><a href="https://github.com/EDOLK">GitHub</a></li>
+        <li><a href="rogue-connector/privacy-policy.html">Rogue Connector privacy policy</a></li>
+      </ul>
+    </div>
+  </footer>
 </body>
 </html>
